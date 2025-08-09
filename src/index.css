@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    /* .mycontainer{
+        @apply container px-40 py-16 bottom-0
+    } */
+}
+
+
+
+html, body, #root {
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
